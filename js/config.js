@@ -8,8 +8,7 @@
 window.SITE_CONFIG = {
     contact: {
         // 問い合わせメールの送信先アドレス
-        // （FormSubmit の確認後に発行されるランダム文字列に置き換えると、アドレスを非公開にできます）
-        toEmail: 'pc9898et@gmail.com',
+        toEmail: '63d0c16421e179f3aece5f1a8c37f42b',
 
         // 受信メールの件名
         subject: '【Tsubomi Inc.】Webサイトからのお問い合わせ',
