@@ -3,6 +3,11 @@
  * FormSubmit（https://formsubmit.co/）経由で、js/config.js に設定したアドレスへ届きます。
  * 届いたメールに「返信」すると、入力されたお客様のアドレス宛に返信できます。
  */
+// 受付停止中（config.js の enabled: false）は、準備中ページへ移動する
+if (window.SITE_CONFIG && window.SITE_CONFIG.contact && window.SITE_CONFIG.contact.enabled === false) {
+    location.replace('contact-preparing.html');
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     const form = document.getElementById('contact-form');
     if (!form) return;
@@ -19,6 +24,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     form.addEventListener('submit', async (e) => {
         e.preventDefault();
+
+        if (config.enabled === false) {
+            setStatus('お問い合わせフォームは現在準備中です。', 'error');
+            return;
+        }
 
         if (!config.toEmail) {
             setStatus('送信先が設定されていません。', 'error');

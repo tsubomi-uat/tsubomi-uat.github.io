@@ -109,3 +109,26 @@
 .contact-form__status.is-success {
     color: var(--color-accent);
 }
+
+/* --------------------------------------------------------------------------
+   準備中のお知らせ（contact-preparing.html）
+   -------------------------------------------------------------------------- */
+.contact-preparing {
+    text-align: center;
+}
+
+.contact-preparing__title {
+    margin-bottom: var(--space-sm);
+    font-size: 1.25rem;
+    letter-spacing: var(--ls-wide);
+    color: var(--color-heading);
+}
+
+.contact-preparing__text {
+    margin-bottom: var(--space-lg);
+    line-height: 2.1;
+}
+
+.contact-preparing__action .btn {
+    min-width: 220px;
+}

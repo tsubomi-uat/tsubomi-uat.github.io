@@ -7,6 +7,12 @@
  */
 window.SITE_CONFIG = {
     contact: {
+        // お問い合わせフォームの受付
+        //   false … 受付停止（pages/contact.html を開くと「準備中」ページへ移動し、送信もできません）
+        //   true  … 受付開始（再開するときは、各ページの「お問い合わせ」リンクも
+        //            contact-preparing.html → contact.html に戻してください）
+        enabled: false,
+
         // 問い合わせメールの送信先アドレス
         toEmail: '63d0c16421e179f3aece5f1a8c37f42b',
 
