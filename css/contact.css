@@ -1,0 +1,111 @@
+@charset "UTF-8";
+/* ==========================================================================
+   お問い合わせページ
+   ========================================================================== */
+
+.contact__lead {
+    margin-bottom: var(--space-lg);
+    line-height: 2.1;
+    text-align: center;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.contact-form__field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.contact-form__label {
+    display: flex;
+    align-items: center;
+    gap: 0.75em;
+    font-size: var(--fs-sm);
+    letter-spacing: var(--ls-wide);
+    color: var(--color-heading);
+}
+
+.contact-form__req {
+    padding: 0.1em 0.6em;
+    border-radius: 2px;
+    font-size: var(--fs-xs);
+    color: var(--color-white);
+    background: var(--color-accent);
+}
+
+.contact-form__input {
+    width: 100%;
+    min-height: 48px;
+    padding: 0.75em 1em;
+    border: 1px solid var(--color-greige);
+    border-radius: 2px;
+    font: inherit;
+    font-size: 1rem; /* iOS のズーム防止 */
+    color: var(--color-text);
+    background: var(--color-white);
+    transition: border-color var(--duration-fast) var(--ease);
+}
+
+.contact-form__input:focus {
+    outline: none;
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px var(--color-accent-soft);
+}
+
+.contact-form__input[aria-invalid="true"] {
+    border-color: #b3554a;
+}
+
+.contact-form__textarea {
+    resize: vertical;
+    line-height: 1.8;
+}
+
+.contact-form__select {
+    appearance: none;
+    padding-right: 2.5em;
+    background-image: linear-gradient(45deg, transparent 50%, var(--color-greige-dark) 50%),
+                      linear-gradient(135deg, var(--color-greige-dark) 50%, transparent 50%);
+    background-position: calc(100% - 1.25em) 50%, calc(100% - 0.9em) 50%;
+    background-size: 0.35em 0.35em;
+    background-repeat: no-repeat;
+}
+
+.contact-form__note {
+    font-size: var(--fs-xs);
+    color: var(--color-text-sub);
+}
+
+.contact-form__submit {
+    margin-top: var(--space-sm);
+    text-align: center;
+}
+
+.contact-form__submit .btn {
+    min-width: 220px;
+}
+
+.contact-form__submit .btn:disabled {
+    opacity: 0.5;
+    cursor: wait;
+}
+
+.contact-form__status {
+    min-height: 1.5em;
+    text-align: center;
+    font-size: var(--fs-sm);
+    line-height: 1.9;
+}
+
+.contact-form__status.is-error {
+    color: #b3554a;
+}
+
+.contact-form__status.is-success {
+    color: var(--color-accent);
+}
